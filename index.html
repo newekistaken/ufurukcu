@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>YKS Tarih - Premium Test Uygulaması</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Dinamik Arkaplan Şekilleri -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  
+  <div class="app-container">
+    <header class="app-header">
+      <div class="header-content">
+        <h1 id="quiz-title">YKS Tarih Testi</h1>
+        <div id="progress" class="progress-badge">Yükleniyor...</div>
+      </div>
+      <div id="verify-panel" class="verify-panel" aria-live="polite" hidden></div>
+    </header>
+
+    <main class="quiz-card" id="quiz-card">
+      <div class="topic-chip" id="topic-chip"></div>
+      <h2 class="question-text" id="question-text">Soru yükleniyor...</h2>
+      
+      <div class="choices-container" id="choices">
+        <!-- Şıklar dinamik eklenecek -->
+      </div>
+      
+      <div id="feedback" class="feedback-panel" hidden>
+        <!-- Geri bildirim (Doğru/Yanlış) -->
+      </div>
+
+      <div class="actions">
+        <button type="button" id="btn-next" class="btn btn-primary" hidden>Sonraki Soru <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+        <button type="button" id="btn-restart" class="btn btn-outline" hidden>Yeniden Başla <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+      </div>
+    </main>
+    <footer class="app-footer">
+      <p>Kayıtlı <span id="total-questions">0</span> soru havuzu üzerinden rastgele 5'li dağılım ile hazırlanmıştır.</p>
+    </footer>
+  </div>
+
+  <script src="data/years1.js"></script>
+  <script src="data/years2.js"></script>
+  <script src="data/facts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
